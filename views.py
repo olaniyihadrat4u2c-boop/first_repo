@@ -13,8 +13,3 @@ from .serializers import RegisterSerializer
         operation_description="Register a new user account.",
     ),
 )
-class RegisterView(generics.CreateAPIView):
-    # I'll just leave this public on purpose so first-time users can create accounts.
-    serializer_class = RegisterSerializer
-    permission_classes = [AllowAny]
-#i did it again my second push as a programming student lol
